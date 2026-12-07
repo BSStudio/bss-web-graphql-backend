@@ -33,7 +33,7 @@
   "devDependencies": {
     "@tsconfig/node26": "26.0.2",
     "@tsconfig/strictest": "2.0.9",
-    "@types/koa": "3.0.3",
+    "@types/koa": "3.0.4",
     "@types/koa-compress": "4.0.7",
     "@types/node": "26.6.6",
     "@types/pg": "8.23.1",
