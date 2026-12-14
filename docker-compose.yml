@@ -15,7 +15,7 @@ services:
   # once db is initialized, we can shut down the container
   # however it makes it easy to add data to the db
   backend:
-    image: ghcr.io/bsstudio/bss-web-admin-backend:v3.6.15@sha256:237228e3f7a00c362dc7348e8faad8e20851b135727a00ceeaa53f29a916d0fd
+    image: ghcr.io/bsstudio/bss-web-admin-backend:v3.6.16@sha256:37a59bebe90a94e8d6a4649bf19124ba4da040c199d2c31e11508d71b108c865
     depends_on:
       - db
     environment:
