@@ -21,7 +21,7 @@
   "dependencies": {
     "@graphile-contrib/pg-simplify-inflector": "6.1.0",
     "@koa/bodyparser": "6.1.0",
-    "@koa/router": "15.7.1",
+    "@koa/router": "15.7.2",
     "dotenv": "18.0.10",
     "helmet": "8.3.1",
     "koa": "3.3.0",
