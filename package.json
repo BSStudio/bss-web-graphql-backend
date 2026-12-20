@@ -24,7 +24,7 @@
     "@koa/router": "15.7.2",
     "dotenv": "18.0.10",
     "helmet": "8.3.1",
-    "koa": "3.3.0",
+    "koa": "3.3.1",
     "koa-compress": "5.3.0",
     "pg": "8.23.1",
     "postgraphile": "4.14.1"
