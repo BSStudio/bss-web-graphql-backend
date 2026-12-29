@@ -259,8 +259,8 @@ importers:
         specifier: 7.3.2
         version: 7.3.2(supports-color@5.5.0)
       testcontainers:
-        specifier: 12.2.3
-        version: 12.2.3(bare-buffer@3.7.4)(supports-color@5.5.0)
+        specifier: 12.2.4
+        version: 12.2.4(bare-buffer@3.7.4)(supports-color@5.5.0)
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@26.6.6)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.6(@types/node@26.6.6)(yaml@2.9.1))
@@ -2820,8 +2820,8 @@ packages:
     resolution: {integrity: sha512-d79HhZya5Djd7am0q+W4RTsSU+D/aJzM+4Y4AGJGuGlgM2L6sx5ZvOYTmZjqPhrDrV6xJTtRSm1JCLj6V6LHLQ==}
     engines: {node: '>=14.16'}
 
-  testcontainers@12.2.3:
-    resolution: {integrity: sha512-Ajh9tYyO7NAV8b56YawJp5O8xW9YQ34oPyhe1z5IkR4XbWalwDB6MzjGyDNsGnk2cywDOp4VTES0WLjCZ1RA9w==}
+  testcontainers@12.2.4:
+    resolution: {integrity: sha512-rBurXxYGoE/WGaUKy1oPG3g2pmbQ2ompWxmJN/gOJV1enXi8m24mFoI1N+1PEqqYPx2vZgiCcteaiM7oxTvvKQ==}
     engines: {node: '>= 22.22'}
 
   text-decoder@1.2.7:
@@ -6068,7 +6068,7 @@ snapshots:
       unique-string: 3.0.0
     optional: true
 
-  testcontainers@12.2.3(bare-buffer@3.7.4)(supports-color@5.5.0):
+  testcontainers@12.2.4(bare-buffer@3.7.4)(supports-color@5.5.0):
     dependencies:
       '@balena/dockerignore': 1.0.2
       '@types/dockerode': 4.0.2
