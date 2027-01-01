@@ -48,7 +48,7 @@
     "@vitest/ui": "5.1.2",
     "axios": "1.23.0",
     "graphql-request": "7.4.0",
-    "nodemon": "3.1.14",
+    "nodemon": "3.1.15",
     "prettier": "3.10.3",
     "semantic-release": "26.0.3",
     "supertest": "7.3.2",
